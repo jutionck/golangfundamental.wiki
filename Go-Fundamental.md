@@ -12,17 +12,6 @@ Go memiliki beberapa kelebihan :
 * Package/modul yang disediakan terbilang lengkap. Karena bahasa ini open source, banyak sekali developer yang juga mengembangkan modul-modul lain yang bisa dimanfaatkan
 
 Topik-topik
-Golang, atau Go adalah bahasa pemrograman yang lahir di tahun 2009. Golang memiliki banyak kelebihan, terbukti dengan banyaknya perusahaan besar yang menggunakan bahasa ini dalam pengembangan produk-produk mereka, hingga level production tentunya.
-Go bisa dikatakan bahasa baru, kenapa baru menurut gua bahasa yang masing rentang 10 tahunan masih bisa di bilang baru, tetapi bukan berarti bahasa baru tidak bisa apa-apa, Go merupakan salah satu bahasa populer semenjak tulisan ini di buat. Kenapa gua bisa bilang gitu karena gua sendiri pun baru belajar bahasa ini. 
-Kalo kalian udah pernah belajar bahasa C agak mirip sih, tapi gak sepenuhnya loh mirip tapi secara garis besar sama. 
-Go memiliki beberapa kelebihan :
-Mendukung konkurensi di level bahasa dengan pengaplikasian cukup mudah
-Mendukung pemrosesan data dengan banyak prosesor dalam waktu yang bersamaan (pararel processing)
-Memiliki garbage collector
-Proses kompilasi sangat cepat
-Bukan bahasa pemrograman yang hirarkial, menjadikan developer tidak perlu ribet memikirkan segmen OOP-nya
-Package/modul yang disediakan terbilang lengkap. Karena bahasa ini open source, banyak sekali developer yang juga mengembangkan modul-modul lain yang bisa dimanfaatkan
-Topik-topik
 1. Instalasi Go
 1. Output
 1. Variable
